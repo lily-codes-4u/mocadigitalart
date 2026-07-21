@@ -1,0 +1,154 @@
+<html> 
+<head>
+<title>Donnie 2017</title>
+<meta name="keywords"
+content="computer art, digital art, moca.virtual.museum, moca, moca museum, art museum, virtual art museum  art exhibit, art gallery, fractals, animations, raytraced art, rendered art, computer drawn art, flash art, new media, virtual museum, web museum, donnie contest">
+<meta name="description" content="MOCA: Museum of Computer Art  Donnie 2017">
+
+<style TYPE="text/css">
+<!--a{text-decoration:none}//--></style>
+<script language="JavaScript">
+<!--
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.0
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && document.getElementById) x=document.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+
+</head>
+
+<body bgcolor="e8e5dc" text="black" link="7d4900" vlink="7d4900" alink="7d4900">
+<font size=2> 
+
+<center>
+<img src="donnie2017top440x140.gif" width=440 height=140><p>
+</center>
+
+<%
+	   Set Upload = Server.CreateObject("Persits.Upload.1")
+                   Upload.SetMaxSize  600000000, False
+                  'Count = Upload.Save("c:\sites\premium\moca\db\upload")
+                  'Count = Upload.Save("d:\root\adon\donarcher.com\data\upload" )
+                  'Count = Upload.Save("c:\websites\mocavirtualmuseum417/moca.virtual.museum\db\inaugural")
+                   Count = Upload.Save("\\boswinfs02\home\users\web\b2622\ez.mocav\db\donnie2018db")
+                  %>
+
+<center>
+
+
+Here is a record of your image files uploaded to the Donnie 2017:<p>
+
+<% 
+For Each File in Upload.Files
+	 Response.Write File.Name & "=<br>" & File.Path & "<br> (" & File.Size & ")<br>" 
+                
+Next
+%>
+<p>
+
+<%
+For Each Item in Upload.Form
+	Response.Write Item.Name & "=" & Item.Value & "<br>"
+Next
+%>
+
+<%
+	'If Upload.Expires <> CDate("9/9/9999") Then Response.Write "<HR>AspUpload valid " & Upload.Expires
+%>
+
+
+
+<FORM METHOD="POST" ACTION="http://www.easycgi.com/scripts/formemail.bml">
+<input type="hidden" name="my_email" value="donarchr@gmail.com">
+<input type="hidden" name="subject" value=Donnie2017>
+<input type="hidden" name="order" value="yourname,email, filename1,title1,filename2,title2,filename3,title3, filename4,title4,filename5,title5, filename6,title6">
+<input type="hidden" name="thankyou_url" value="http://moca.virtual.museum/donnie2017/submitthanks.htm">
+
+
+<b>Please complete this form. You can save keystrokes by copying filenames from above via your mouse into this form.</b><p>
+
+Your name<br>
+<input type="text" name="yourname" size=28 maxlength=40><p>
+
+Your email address<br>
+<input type="text" name="email" size=28 maxlength=40>
+<p>&nbsp;<p>
+
+Filename 1<br>
+<input type="text" name="filename1" size=28 maxlength=40><p>
+
+Image title 1 <br>
+<input type="text" name="title1" size=28 maxlength=40>
+
+<p>&nbsp;<p>
+
+Filename 2<br>
+<input type="text" name="filename2" size=28 maxlength=40><p>
+
+Image title 2<br>
+<input type="text" name="title2" size=28 maxlength=40>
+
+<p>&nbsp;<p>
+
+Filename 3<br>
+<input type="text" name="filename3" size=28 maxlength=40><p>
+
+Image title 3<br>
+<input type="text" name="title3" size=28 maxlength=40>
+
+<p>&nbsp;<p>
+
+Filename 4 <br>
+<input type="text" name="filename4" size=28 maxlength=40><p>
+
+Image title 4<br>
+<input type="text" name="title4" size=28 maxlength=40>
+
+<p>&nbsp;<p>
+
+Filename 5<br>
+<input type="text" name="filename5" size=28 maxlength=40><p>
+
+Image title 5<br>
+<input type="text" name="title5" size=28 maxlength=40>
+
+<p>&nbsp;<p>
+
+Filename 6<br>
+<input type="text" name="filename6" size=28 maxlength=40><p>
+
+Image title 6<br>
+<input type="text" name="title6" size=28 maxlength=40>
+
+<p>&nbsp;<p>
+
+<input type=submit value="Send"><p> 
+
+
+</FORM>
+</center>
+
+</body>
+</html>
+
+
+
